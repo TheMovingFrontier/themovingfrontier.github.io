@@ -1,0 +1,22 @@
+@font-face{font-family:Grenze;font-weight:800;src:url(fonts/grenze-latin-800-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Alegreya Sans";font-weight:500;src:url(fonts/alegreya-sans-latin-500-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Alegreya Sans";font-weight:800;src:url(fonts/alegreya-sans-latin-800-normal.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#F3EFE6;color:#08343B;font:500 1.2rem/1.55 "Alegreya Sans",sans-serif;min-height:100vh;display:flex;flex-direction:column}
+h1,h2{font-family:Grenze,serif;font-weight:800;line-height:1.05;text-wrap:balance}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid #F2B441;outline-offset:4px}
+.hero{position:relative;overflow:hidden;background:#0E5A63;color:#F3EFE6;min-height:78vh;display:flex;align-items:center;padding:3rem clamp(1.25rem,6vw,6rem)}
+.hero svg{position:absolute;inset:0 0 0 auto;height:100%;width:45%}
+.hero div{position:relative;max-width:min(34rem,58vw)}
+.hero h1{font-size:clamp(2.8rem,8vw,6.5rem);margin:0 0 1rem}
+.hero p{font-size:1.4rem;margin:0 0 2rem}
+.button{display:inline-block;background:#F3EFE6;color:#08343B;font-weight:800;text-decoration:none;padding:.8rem 1.4rem;border-radius:4px}
+.button:hover{background:#fff}
+main.text{flex:1;width:100%;max-width:46rem;margin:0 auto;padding:3rem 1.25rem}
+main.text h1{font-size:2.8rem}
+main.text h2{font-size:1.6rem;margin:2.2rem 0 .4rem}
+.about{max-width:46rem;margin:0 auto;padding:3.5rem 1.25rem}
+.about h2{font-size:2.2rem;margin:0}
+footer{margin-top:auto;background:#08343B;color:#F3EFE6;padding:1.5rem clamp(1.25rem,6vw,6rem);display:flex;gap:1.5rem;flex-wrap:wrap}
+@media(max-width:700px){.hero{align-items:flex-start}.hero div{max-width:none}.hero svg{width:100%;height:45%;inset:auto 0 0 0}}
