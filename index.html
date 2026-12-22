@@ -3,28 +3,54 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Moving Frontier</title>
-<meta name="description" content="Animated stories about the peoples and empires that redrew Eurasia.">
-<link rel="icon" href="icon.png">
-<link rel="stylesheet" href="style.css">
+<title>The Moving Frontier: animated history of Eurasia</title>
+<meta name="description" content="Animated stories about the peoples and empires that redrew Eurasia, with maps, sources and an honest look at what historians dispute.">
+<link rel="canonical" href="https://themovingfrontier.github.io/">
+<meta property="og:site_name" content="The Moving Frontier">
+<meta property="og:title" content="The Moving Frontier: animated history of Eurasia">
+<meta property="og:description" content="Animated stories about the peoples and empires that redrew Eurasia, with maps, sources and an honest look at what historians dispute.">
+<meta property="og:url" content="https://themovingfrontier.github.io/">
+<meta property="og:image" content="https://themovingfrontier.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0E5A63">
+<link rel="icon" href="./icon.png">
+<link rel="preload" href="./fonts/grenze-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./style.css">
+<script src="./site.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"The Moving Frontier","url":"https://themovingfrontier.github.io/","logo":"https://themovingfrontier.github.io/icon.png","sameAs":["https://www.youtube.com/@TheMovingFrontier","https://www.tiktok.com/@themovingfrontier"]}</script>
 </head>
-<body>
-<header class="hero">
-<svg viewBox="0 0 600 800" preserveAspectRatio="none" aria-hidden="true">
-<path d="M260 0C140 200 200 260 330 310S500 420 400 520 160 640 260 800H600V0Z" fill="#B8322A"/>
-<g fill="none" stroke-width="8"><path d="M130 0C10 200 70 260 200 310S370 420 270 520 30 640 130 800" stroke="#F2B441" opacity=".35"/><path d="M195 0C75 200 135 260 265 310S435 420 335 520 95 640 195 800" stroke="#F2B441" opacity=".65"/><path d="M260 0C140 200 200 260 330 310S500 420 400 520 160 640 260 800" stroke="#F3EFE6" stroke-width="12"/></g>
-</svg>
-<div>
-<h1>The Moving Frontier</h1>
-<p>How peoples, empires and borders moved</p>
-<a class="button" href="https://www.youtube.com/@TheMovingFrontier">Watch on YouTube</a>
-</div>
-</header>
-<main class="about">
-<h2>Borders look permanent on a map. History says otherwise.</h2>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="./"><img src="./icon.png" alt="" width="40" height="40">The Moving Frontier</a>
+<nav aria-label="Main"><a href="./#stories">Stories</a><a href="./#map">Map</a><a href="./how-we-work/">How we work</a></nav></header>
+<main id="main">
+<section class="hero"><svg class="frontier" viewBox="0 0 600 800" preserveAspectRatio="none" aria-hidden="true"><g class="edge"><path d="M260 -10C140 200 200 260 330 310S500 420 400 520 160 640 260 810H1100V-10Z" fill="#B8322A"/></g><g fill="none" vector-effect="non-scaling-stroke"><path class="old far" d="M260 -10C140 200 200 260 330 310S500 420 400 520 160 640 260 810" transform="translate(-130)"/><path class="old" d="M260 -10C140 200 200 260 330 310S500 420 400 520 160 640 260 810" transform="translate(-65)"/><path class="edge now" d="M260 -10C140 200 200 260 330 310S500 420 400 520 160 640 260 810"/></g></svg>
+<div class="words"><h1>The Moving Frontier</h1><p>How peoples, empires and borders moved</p>
+<p class="actions"><a class="button" href="./stories/kalmyk-exodus/">Watch the latest story</a><a class="button ghost" href="https://www.youtube.com/@TheMovingFrontier?sub_confirmation=1">Subscribe</a></p></div>
+<div class="caravan" role="img" aria-label="Riders, camels, carts and families of several steppe peoples travelling in a long column"></div></section>
+
+<section class="stories" id="stories">
+<article class="feature"><a class="picture" href="./stories/kalmyk-exodus/" tabindex="-1" aria-hidden="true"><img src="./assets/kalmyk-exodus-cover.webp" alt="" width="1600" height="900"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></a>
+<div><h2><a href="./stories/kalmyk-exodus/">The Nation That Tried to Go Home</a></h2><p class="meta">The Kalmyk exodus, 1771. Video, 9:44.</p><p>In January 1771, most of a nation packed up its tents and fled the Russian Empire. They were riding towards a homeland most of them had never seen, and one that another empire had just emptied.</p>
+<p><a class="more" href="./stories/kalmyk-exodus/">Watch, with maps and sources</a></p></div></article>
+
+<article class="soon"><img src="./assets/koten-cumans-cover.webp" alt="A crowd with torches in front of a closed palace door at night" width="1600" height="900" loading="lazy">
+<div><p class="date">Opens Sunday 27 December, 16:00 Brussels time</p><h2>They Fled the Mongols. Hungary Killed Their King.</h2><p class="meta">Köten and the Cumans, 1241</p><p>The Cumans came to Hungary for safety, and to fight at its side. In March 1241, with Mongol riders burning villages around Pest, an angry crowd broke into a palace and killed the man who led them.</p>
+<p><a class="more" href="https://www.youtube.com/@TheMovingFrontier?sub_confirmation=1">Subscribe to catch it on YouTube</a></p></div></article>
+</section>
+
+<section class="atlas" id="map"><div class="intro"><h2>Where the stories happen</h2><p>Every story starts on the same map of Eurasia. Choose a red dot to open its story.</p></div>
+<svg class="map" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" role="group" aria-label="Map of Eurasia with the places where our stories happen"><image href="./assets/eurasia.webp" width="1920" height="1080"/><g class="pin soon" transform="translate(292.3 214)"><circle class="hit" r="70"/><circle r="17"/><text x="0" y="64" text-anchor="middle">Pest, 1241<tspan class="note" x="0" dy="1.05em">from 27 December</tspan></text></g><mask id="route-1" maskUnits="userSpaceOnUse" x="0" y="0" width="1920" height="1080"><path class="draw" pathLength="1" d="M838,431.6C843.6 433.4 859 440.3 871.6 442.1C884.2 443.9 898.7 439.6 913.7 442.3C928.7 445 945.4 453.2 961.4 458.1C977.5 463 993.8 473.3 1010 471.6C1026.2 469.9 1040.1 450.6 1058.4 447.9C1076.7 445.2 1102.1 457.1 1119.6 455.5C1137.1 454 1146.9 439.8 1163.3 438.6C1179.8 437.5 1196.6 442.6 1218.3 448.6C1240 454.6 1269.2 465.4 1293.3 474.6C1317.4 483.9 1351.4 491.9 1362.9 504.1C1374.4 516.3 1356.2 536.1 1362.4 548C1368.7 559.9 1384.9 569.3 1400.4 575.7C1415.9 582.1 1434 585.5 1455.5 586.4C1477 587.3 1517 582.1 1529.3 581.2"/></mask><path class="route" d="M838,431.6C843.6 433.4 859 440.3 871.6 442.1C884.2 443.9 898.7 439.6 913.7 442.3C928.7 445 945.4 453.2 961.4 458.1C977.5 463 993.8 473.3 1010 471.6C1026.2 469.9 1040.1 450.6 1058.4 447.9C1076.7 445.2 1102.1 457.1 1119.6 455.5C1137.1 454 1146.9 439.8 1163.3 438.6C1179.8 437.5 1196.6 442.6 1218.3 448.6C1240 454.6 1269.2 465.4 1293.3 474.6C1317.4 483.9 1351.4 491.9 1362.9 504.1C1374.4 516.3 1356.2 536.1 1362.4 548C1368.7 559.9 1384.9 569.3 1400.4 575.7C1415.9 582.1 1434 585.5 1455.5 586.4C1477 587.3 1517 582.1 1529.3 581.2" mask="url(#route-1)"/><a href="./stories/kalmyk-exodus/" aria-label="The Nation That Tried to Go Home"><g class="pin" transform="translate(838 431.6)"><circle class="hit" r="70"/><circle r="17"/><text x="0" y="-44" text-anchor="middle">Volga to Ili, 1771</text></g></a></svg>
+<p class="credit">Routes are approximations. Map data: Natural Earth.</p></section>
+
+<section class="honest"><div class="intro"><h2>Borders look permanent on a map. History says otherwise.</h2>
 <p>The Moving Frontier tells animated stories about the peoples and empires that redrew Eurasia: Turks, Mongols and the riders of the steppe, and the cities, walls and kingdoms they met along the way.</p>
-<p>Sources are listed under every video, and we say so when historians disagree.</p>
+<p>Sources are listed under every video, and we say so when historians disagree. You can see it on the map too:</p></div>
+<dl class="key"><div><dt><svg viewBox="0 0 120 72" aria-hidden="true"><path d="M8 46C40 10 70 62 112 24" fill="none" stroke="#B8322A" stroke-width="7" stroke-linecap="round" stroke-dasharray="14 11"/></svg>A dashed line</dt><dd>is an approximate route. We know some points along it and drew the rest.</dd></div><div><dt><svg viewBox="0 0 120 72" aria-hidden="true"><path d="M18 38C14 14 44 8 66 12S112 22 104 44 60 64 40 60 20 52 18 38Z" fill="#B8322A" fill-opacity=".3" stroke="#B8322A" stroke-opacity=".6" stroke-width="3"/></svg>A soft patch</dt><dd>is an area without a hard border. People lived there, but nobody drew a line around it.</dd></div><div><dt><svg viewBox="0 0 120 72" aria-hidden="true"><g stroke="#8A5A00" stroke-width="3"><circle cx="24" cy="36" r="9" fill="#F2B441"/><circle cx="60" cy="36" r="9" fill="#F2B441"/><circle cx="96" cy="36" r="9" fill="none"/></g></svg>A hollow light</dt><dd>is a number that historians dispute. A filled one is on firmer ground.</dd></div></dl>
+<p><a class="more" href="./how-we-work/">How we work</a></p></section>
+<section class="follow"><div><h2>Join the journey</h2><p>New stories appear on YouTube first.</p></div><p class="actions"><a class="button" href="https://www.youtube.com/@TheMovingFrontier?sub_confirmation=1">Subscribe on YouTube</a><a class="button ghost" href="https://www.tiktok.com/@themovingfrontier">Follow on TikTok</a></p></section>
 </main>
-<footer><a href="privacy.html">Privacy policy</a><a href="https://www.youtube.com/@TheMovingFrontier">YouTube</a></footer>
+<footer><p>The Moving Frontier<br>How peoples, empires and borders moved</p>
+<nav aria-label="Footer"><a href="https://www.youtube.com/@TheMovingFrontier">YouTube</a><a href="https://www.tiktok.com/@themovingfrontier">TikTok</a><a href="./how-we-work/">How we work</a><a href="./privacy.html">Privacy policy</a></nav></footer>
 </body>
 </html>
