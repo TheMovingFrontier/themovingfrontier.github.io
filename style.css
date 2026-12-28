@@ -46,6 +46,7 @@ nav a:hover{text-decoration-color:currentColor}
 .hero h1{font-size:clamp(3.2rem,8.4vw,7.2rem);line-height:.95;margin-bottom:1.2rem}
 .words>p:not(.actions){font-size:clamp(1.3rem,2vw,1.6rem);margin-bottom:2rem}
 .frontier{position:absolute;top:0;right:0;height:100%;width:52%;overflow:visible}
+.narrow-only{display:none}
 .frontier path{vector-effect:non-scaling-stroke}
 .old{stroke:var(--sun);stroke-width:9;opacity:.65}
 .far{stroke-width:6;opacity:.35}
@@ -178,10 +179,13 @@ footer p{margin:0}
 @media(max-width:46rem){
 .home .top{justify-content:flex-start}
 .home .brand{display:none}
-.hero{align-items:flex-start;padding:6rem var(--gutter) 0;min-height:max(42rem,min(100svh,52rem))}
+.hero{align-items:flex-start;padding:6rem var(--gutter) 21rem;min-height:0}
 .words{max-width:none}
-.frontier{top:auto;bottom:0;height:46%;width:100%}
-.caravan{height:160px}
+.wide-only{display:none}
+.narrow-only{display:block;top:auto;bottom:0;height:20.5rem;width:100%}
+.caravan,.closing .caravan{height:188px;background:linear-gradient(var(--night),var(--night)) bottom/100% 29px no-repeat}
+.caravan>[role=img]{height:160px}
+.closing{padding-bottom:calc(188px + 2rem)}
 .old{stroke-width:6}.far{stroke-width:4}.now{stroke-width:11}
 .feature,.soon,.pair,.key,.closing,.story .read>section{grid-template-columns:minmax(0,1fr)}
 .read figure{position:static;order:-1}
