@@ -18,7 +18,7 @@ img,svg,iframe{display:block;max-width:100%}
 img{height:auto}
 a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:.08em}
 a:focus-visible{outline:3px solid var(--sun);outline-offset:4px}
-main :is(.feature,.text,.story,.honest) a:focus-visible{outline-color:var(--madder)}
+main :is(.feature,.text,.story,.honest,.cards) a:focus-visible{outline-color:var(--madder)}
 [id]{scroll-margin-top:1.5rem}
 .skip{position:absolute;left:-99rem;z-index:9;background:var(--felt);color:var(--night);padding:.6rem 1rem}
 .skip:focus{left:1rem;top:1rem}
@@ -111,10 +111,10 @@ a:hover>.play{background:var(--clay)}
 .key dt{font:800 1.5rem/1.1 Grenze,serif}
 .key svg{width:7.5rem;margin-bottom:.6rem}
 .key dd{margin:.3rem 0 0}
-.follow{background:var(--madder);color:var(--felt);padding:clamp(2.5rem,5vw,4rem) var(--gutter);display:flex;flex-wrap:wrap;gap:1.5rem 3rem;align-items:center;justify-content:space-between}
-.follow h2{margin-bottom:.4rem}
-.follow p{margin:0}
-.follow .button:hover{color:var(--clay)}
+.closing{background:var(--teal) url(assets/caravan.webp) 70% bottom/1634px 160px repeat-x;color:var(--felt);padding:clamp(3rem,6vw,5rem) var(--gutter) calc(160px + clamp(2rem,4vw,3.5rem));display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:2.5rem clamp(2rem,6vw,6rem);align-items:end}
+.closing h2,.closing h3{margin-bottom:.6rem}
+.closing p{max-width:38rem}
+.closing .actions{margin-top:1.4rem}
 
 .story{max-width:76rem;margin:0 auto;padding:clamp(2rem,5vw,4rem) var(--gutter) var(--gap)}
 .story header{margin-bottom:1.5rem}
@@ -135,6 +135,17 @@ a:hover>.play{background:var(--clay)}
 .chapters a:hover img{outline-color:var(--madder)}
 .chapters time{font-weight:800;color:var(--madder);margin-right:.25rem}
 .chapters li:first-child span{font-size:1.4rem}
+.jump{gap:.2rem 1.8rem;margin-top:1.5rem}
+.jump a{font-weight:800;text-decoration-color:var(--madder)}
+.jump a:hover{color:var(--madder)}
+.story .read>section{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:1.5rem clamp(2rem,5vw,4rem);align-items:start;margin-top:clamp(2.5rem,5vw,4rem)}
+.read>section p{max-width:36rem;font-size:1.25rem;line-height:1.6}
+.read h3{font-size:clamp(1.6rem,2.6vw,2rem);margin-bottom:.9rem}
+.read figure{margin:0;position:sticky;top:1.5rem}
+.read img{border-radius:4px}
+.read figcaption{margin-top:.6rem;font-size:1.05rem}
+.read figcaption a{text-decoration-color:var(--madder)}
+.read figcaption a:hover{color:var(--madder)}
 .story .map{width:100%;border-radius:4px;margin-top:1.5rem}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(2rem,5vw,4.5rem)}
 .pair h2{font-size:clamp(1.7rem,3vw,2.2rem)}
@@ -167,7 +178,9 @@ footer p{margin:0}
 .frontier{top:auto;bottom:0;height:46%;width:100%}
 .caravan{height:160px;background-size:1634px 160px}
 .old{stroke-width:6}.far{stroke-width:4}.now{stroke-width:11}
-.feature,.soon,.pair,.key{grid-template-columns:minmax(0,1fr)}
+.feature,.soon,.pair,.key,.closing,.story .read>section{grid-template-columns:minmax(0,1fr)}
+.read figure{position:static;order:-1}
+.jump a{padding:.35rem 0}
 .soon>div{padding:0 1.25rem 1.5rem}
 .key div{display:grid;grid-template-columns:6rem 1fr;column-gap:1.2rem}
 .key dt{display:contents}
