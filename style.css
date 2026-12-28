@@ -52,7 +52,7 @@ nav a:hover{text-decoration-color:currentColor}
 .far{stroke-width:6;opacity:.35}
 .now{stroke:var(--felt);stroke-width:16}
 .caravan{position:absolute;inset:auto 0 0;height:235px}
-.caravan>[role=img]{height:100%;background:url(assets/caravan.webp) right bottom/auto 100% repeat-x}
+.caravan>[role=img]{height:100%;background:url(assets/caravan.webp?v=6ce73990) right bottom/auto 100% repeat-x}
 .caravan canvas{display:block;width:100%;height:100%}
 .caravan button{position:absolute;right:var(--gutter);bottom:0;display:flex;align-items:end;height:26px;padding:0 .5rem 3px;background:none;border:0;color:var(--felt);font:inherit;font-size:.8rem;line-height:1;cursor:pointer}
 .caravan button:hover{color:var(--sun)}

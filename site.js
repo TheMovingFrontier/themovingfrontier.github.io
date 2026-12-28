@@ -34,12 +34,14 @@ if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: re
 
 // De stoet trekt in een lange lus over de heuvels. Elke figuur schuift per beeld precies zo ver op als de voet die op de grond staat.
 // Tot de beelden er zijn, en bij minder beweging of databesparing, blijft het stilstaande beeld staan.
-const assets = new URL("assets/", document.currentScript.src);
+// Het kenmerk achter site.js?v= geldt ook voor deze beelden, zodat ze na een update samen vernieuwen.
+const script = new URL(document.currentScript.src);
+const asset = (name) => new URL(`assets/${name}${script.search}`, script);
 let company;
-const loadCompany = () => company ??= fetch(new URL("caravan.json", assets)).then((r) => r.json()).then(async (plan) => {
+const loadCompany = () => company ??= fetch(asset("caravan.json")).then((r) => r.json()).then(async (plan) => {
   const images = await Promise.all(plan.sheets.map(async ({ id }) => {
     const image = new Image();
-    image.src = new URL(`walk-${id}.webp`, assets);
+    image.src = asset(`walk-${id}.webp`);
     await image.decode();
     return image;
   }));
